@@ -1,0 +1,47 @@
+.courses-container {
+  padding: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.courses-title {
+  font-size: 2.5rem;
+  color: #0077cc;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.courses-intro {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.courses-section {
+  margin-bottom: 30px;
+}
+
+.courses-section h2 {
+  color: #005b99;
+  margin-bottom: 10px;
+}
+
+.courses-section ul {
+  padding-left: 20px;
+}
+
+.courses-section ul li {
+  margin-bottom: 8px;
+}
+
+.courses-section a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.courses-section a:hover {
+  text-decoration: underline;
+}

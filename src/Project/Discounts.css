@@ -1,0 +1,38 @@
+.discounts-container {
+  padding: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.discounts-title {
+  font-size: 2.5rem;
+  color: #0077cc;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.discounts-intro {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.discounts-section {
+  margin-bottom: 30px;
+}
+
+.discounts-section h2 {
+  color: #005b99;
+  margin-bottom: 10px;
+}
+
+.discounts-section ul {
+  padding-left: 20px;
+}
+
+.discounts-section ul li {
+  margin-bottom: 8px;
+}
